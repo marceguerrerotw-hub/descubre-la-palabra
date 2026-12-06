@@ -197,7 +197,7 @@ footer{display:flex;align-items:flex-end;justify-content:space-between;gap:12px 
   <p class="soft"><span class="gold">Cuanto más rápido respondas, más puntos.</span></p>
   <form id="joinForm">
    <label for="name">Tu nombre o apodo</label>
-   <input id="name" maxlength="25" autocomplete="off" placeholder="Ej: Mía">
+   <input id="name" maxlength="25" autocomplete="off" placeholder="Ej: Pastora Marcela">
    <button>Entrar al juego</button>
    <p class="err" id="joinErr"></p>
   </form>
